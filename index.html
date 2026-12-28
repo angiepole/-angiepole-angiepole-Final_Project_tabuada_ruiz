@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Whisker Haven Cafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+
+    <header class="top">
+      <div class="wrap">
+        <a class="logo" href="#home"><span aria-hidden="true">🐾</span> Whisker Haven Cafe</a>
+        <input type="checkbox" id="navToggle" class="nav-toggle" aria-label="Toggle menu">
+        <label for="navToggle" class="btn menu-btn" data-variant="secondary" data-size="sm">Menu</label>
+        <nav id="mainNav" aria-label="Main">
+          <a class="link active" href="#home">Home</a>
+          <a class="link" href="#products">Products & Services</a>
+          <a class="link" href="#pricing">Pricing</a>
+          <a class="link" href="#about">About Us</a>
+          <a class="link" href="#m-contact">Contact</a>
+          <a class="btn" data-variant="ghost" data-size="sm"
+            href="#" onclick="showLogin(event)">Log In</a>
+          <a class="btn" data-variant="primary" data-size="sm"
+             href="#" onclick="showSignup(event)">Sign Up</a>
+          <details class="settings">
+            <summary class="btn gear" data-variant="secondary" aria-label="Settings">
+              <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>
+              </svg>
+            </summary>
+            <div class="dropdown" id="settingsMenu" role="menu" aria-label="Settings">
+              <a role="menuitem" href="#m-profile">Edit profile</a>
+              <a role="menuitem" href="#m-password">Change password</a>
+              <a role="menuitem" href="#m-notifs">Notifications</a>
+              <a role="menuitem" href="#m-privacy">Privacy</a>
+              <a role="menuitem" href="#m-terms">Terms & conditions</a>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="wrap">
+          <h1>Coffee, cake and a lap full of cats.</h1>
+          <p>Whisker Haven Cafe is a cozy cat lounge in Davao City. Sip a latte while 14 rescue cats nap, play and look for their forever homes.</p>
+          <div class="row">
+            <a class="btn" data-variant="accent" data-size="lg" href="#m-book">Book a cuddle session</a>
+            <a class="btn" data-variant="secondary" data-size="lg" href="#products">See what we offer</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+        </figure>
+      </section>
+
+      <section class="block block-sec" id="products">
+        <div class="wrap">
+          <h2>Products & Services</h2>
+          <p class="lead">Everything is cat-friendly and made fresh each morning.</p>
+          <div class="grid g3">
+            <div class="card">
+              <span class="emoji" aria-hidden="true">🐾</span>
+              <h3>Cat lounge</h3>
+              <p>Play, pet and nap beside our rescue cats in a calm, clean space.</p>
+              <a class="btn" data-variant="ghost" data-size="sm" href="#m-rules">Lounge rules</a>
+            </div>
+            <div class="card">
+              <span class="emoji" aria-hidden="true">🐾</span>
+              <h3>Coffee & pastries</h3>
+              <p>Espresso drinks, matcha and cat-shaped cookies baked daily.</p>
+              <a class="btn" data-variant="ghost" data-size="sm" href="#menu">View menu</a>
+            </div>
+            <div class="card">
+              <span class="emoji" aria-hidden="true">🐾</span>
+              <h3>Adopt a cat</h3>
+              <p>Meet adoptable cats and start the paperwork with our rescue partner.</p>
+              <a class="btn" data-variant="ghost" data-size="sm" href="#m-adopt">Adoption info</a>
+            </div>
+            <div class="card">
+              <span class="emoji" aria-hidden="true">🐾</span>
+              <h3>Private events</h3>
+              <p>Birthdays and team days with a reserved lounge and a cake.</p>
+              <a class="btn" data-variant="ghost" data-size="sm" href="#m-book">Ask about events</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block block-surface" id="pricing">
+        <div class="wrap pricing-wrap">
+          <h2>Pricing & menu</h2>
+          <p class="lead">Every lounge visit includes one free drink. Switch between our entry plans and the food &amp; drinks menu.</p>
+          <div class="tabs" id="menu" role="group" aria-label="Pricing sections">
+            <a class="tab-plans" href="#pricing">Entry plans</a>
+            <a class="tab-menu" href="#menu">Food & drinks</a>
+          </div>
+
+          <div class="grid g3 plans-panel">
+            <div class="card">
+              <h3>Drop-in</h3>
+              <div class="price">₱150</div>
+              <ul>
+                <li>1 hour in the lounge</li>
+                <li>1 free drink</li>
+                <li>Walk-ins welcome</li>
+              </ul>
+              <a class="btn" data-variant="secondary" href="#m-book">Book drop-in</a>
+            </div>
+            <div class="card featured">
+              <h3>Day pass</h3>
+              <div class="price">₱400</div>
+              <ul>
+                <li>All-day lounge access</li>
+                <li>2 free drinks</li>
+                <li>10% off pastries</li>
+              </ul>
+              <a class="btn" data-variant="primary" href="#m-book">Book day pass</a>
+            </div>
+            <div class="card">
+              <h3>Purr Pass</h3>
+              <div class="price">₱800</div>
+              <ul>
+                <li>8 visits a month</li>
+                <li>Free drink each visit</li>
+                <li>Early event access</li>
+              </ul>
+              <a class="btn" data-variant="secondary" href="#m-signup">Get Purr Pass</a>
+            </div>
+          </div>
+
+          <div class="menu-panel">
+            <p class="lead">Available today, 10am to 9pm. Our kitchen is separate from the cat lounge, and cats are never allowed on tables.</p>
+
+            <input type="radio" name="cat" id="cat-coffee" class="tab-input" checked>
+            <input type="radio" name="cat" id="cat-noncoffee" class="tab-input">
+            <input type="radio" name="cat" id="cat-pastries" class="tab-input">
+            <input type="radio" name="cat" id="cat-meals" class="tab-input">
+
+            <div class="tabs" role="group" aria-label="Menu categories">
+              <label for="cat-coffee">Coffee</label>
+              <label for="cat-noncoffee">Non-coffee</label>
+              <label for="cat-pastries">Pastries</label>
+              <label for="cat-meals">Meals</label>
+            </div>
+
+            <div class="menu-grid menu-cat cat-coffee">
+              <div class="item">
+                <img class="menu-photo" src="images/espresso.jpg" alt="Espresso">
+                <div class="menu-item-info">
+                  <div><h3>Espresso</h3><p>Double shot, rich and bold</p></div>
+                  <span class="p">₱90</span>
+                </div>
+              </div>
+
+              <div class="item">
+                <img class="menu-photo" src="images/americano.png" alt="Americano">
+                <div class="menu-item-info">
+                  <div><h3>Americano</h3><p>Hot or iced</p></div>
+                  <span class="p">₱100</span>
+                </div>
+              </div>
+
+              <div class="item">
+                <img class="menu-photo" src="images/cafe latte.png" alt="Cafe latte">
+                <div class="menu-item-info">
+                  <div><h3>Cafe latte</h3><p>Smooth with steamed milk</p></div>
+                  <span class="p">₱100</span>
+                </div>
+              </div>
+
+              <div class="item">
+                <img class="menu-photo" src="images/Spanish latte.png" alt="Spanish latte">
+                <div class="menu-item-info">
+                  <div><h3>Spanish latte</h3><p>Sweet condensed milk, strong espresso</p></div>
+                  <span class="p">₱100</span>
+                </div>
+              </div>
+
+              <div class="item">
+                <img class="menu-photo" src="images/Mocha.png" alt="Mocha">
+                <div class="menu-item-info">
+                  <div><h3>Mocha</h3><p>Chocolate and espresso</p></div>
+                  <span class="p">₱110</span>
+                </div>
+              </div>
+
+              <div class="item">
+                <img class="menu-photo" src="images/Caramel macchiato.png" alt="Caramel macchiato">
+                <div class="menu-item-info">
+                  <div><h3>Caramel macchiato</h3><p>Vanilla, milk and caramel drizzle</p></div>
+                  <span class="p">₱115</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-grid menu-cat cat-noncoffee">
+              <div class="item">
+                <img class="menu-photo" src="images/Matcha latte.png" alt="Matcha latte">
+                <div class="menu-item-info">
+                  <div><h3>Matcha latte</h3><p>Ceremonial-grade matcha with milk</p></div>
+                  <span class="p">₱100</span>
+                </div>
+              </div>
+
+              <div class="item">
+                <img class="menu-photo" src="images/Hot Chocolate.png" alt="Hot chocolate">
+                <div class="menu-item-info">
+                  <div><h3>Hot chocolate</h3><p>Thick and creamy</p></div>
+                  <span class="p">₱120</span>
+                </div>
+              </div>
+
+              <div class="item">
+                <img class="menu-photo" src="images/Strawberry milk.png" alt="Strawberry milk">
+                <div class="menu-item-info">
+                  <div><h3>Strawberry milk</h3><p>Fresh strawberry pure</p></div>
+                  <span class="p">₱120</span>
+                </div>
+              </div>
+
+              <div class="item">
+                <img class="menu-photo" src="images/Fruit tea.png" alt="Fruit tea">
+                <div class="menu-item-info">
+                  <div><h3>Fruit tea</h3><p>Peach or lemon, hot or iced</p></div>
+                  <span class="p">₱120</span>
+                </div>
+              </div>
+
+              <div class="item">
+                <img class="menu-photo" src="images/Mango shake.png" alt="Mango shake">
+                <div class="menu-item-info">
+                  <div><h3>Mango shake</h3><p>Davao mangoes, blended</p></div>
+                  <span class="p">₱140</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-grid menu-cat cat-pastries">
+              <div class="item">
+                <img class="menu-photo" src="images/Cookies.png" alt="Cookies">
+                <div class="menu-item-info">
+                  <div><h3>Cat-paw cookies</h3><p>Butter cookies, 3 pieces</p></div>
+                  <span class="p">₱90</span>
+                </div>
+              </div>
+
+              <div class="item">
+                <img class="menu-photo" src="images/Butter croissant.png" alt="Croissant">
+                <div class="menu-item-info">
+                  <div><h3>Butter croissant</h3><p>Baked every morning</p></div>
+                  <span class="p">₱110</span>
+                </div>
+              </div>
+
+   <div class="item">
+      <img class="menu-photo" src="images/Cheesecake.png" alt="Cheesecake">
+      <div class="menu-item-info">
+        <div><h3>Cheesecake slice</h3><p>Classic baked, berry sauce</p></div>
+        <span class="p">₱150</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <img class="menu-photo" src="images/Cinnamon.png" alt="Cinnamon roll">
+      <div class="menu-item-info">
+        <div><h3>Cinnamon roll</h3><p>Warm with cream cheese glaze</p></div>
+        <span class="p">₱120</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <img class="menu-photo" src="images/Ube pandesal.png" alt="Pandesal">
+      <div class="menu-item-info">
+        <div><h3>Ube cheese pandesal</h3><p>4 pieces, soft and purple</p></div>
+        <span class="p">₱80</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <img class="menu-photo" src="images/Brownie.png" alt="Brownie">
+      <div class="menu-item-info">
+        <div><h3>Fudgy brownie</h3><p>Dark chocolate</p></div>
+        <span class="p">₱100</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-grid menu-cat cat-meals">
+    <div class="item">
+      <img class="menu-photo" src="images/chicken.jpg" alt="Chicken pesto pasta">
+      <div class="menu-item-info">
+        <div><h3>Chicken pesto pasta</h3><p>Basil pesto, grilled chicken</p></div>
+        <span class="p">₱220</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <img class="menu-photo" src="images/carbonara.jpg" alt="Carbonara">
+      <div class="menu-item-info">
+        <div><h3>Creamy carbonara</h3><p>Bacon, cream and parmesan</p></div>
+        <span class="p">₱210</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <img class="menu-photo" src="images/sandwich.jpg" alt="Tuna sandwich">
+      <div class="menu-item-info">
+        <div><h3>Tuna melt sandwich</h3><p>Toasted with cheddar</p></div>
+        <span class="p">₱190</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <img class="menu-photo" src="images/silog.jpg" alt="Silog">
+      <div class="menu-item-info">
+        <div><h3>Silog plate</h3><p>Garlic rice, egg and sausage</p></div>
+        <span class="p">₱170</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <img class="menu-photo" src="images/fries.jpg" alt="Fries">
+      <div class="menu-item-info">
+        <div><h3>Crispy fries</h3><p>Salted, with garlic mayo</p></div>
+        <span class="p">₱120</span>
+      </div>
+    </div>
+  </div>
+
+  <p class="note">Please tell us about any allergies before ordering. Oat and soy milk are available for +₱20.</p>
+</div>
+</div>
+</section>
+
+<section class="block" id="about">
+  <div class="wrap">
+    <h2>About Us</h2>
+    <p class="lead">We opened Whisker Haven to give rescue cats a warm place to wait and give people a place to unwind. Since 2023 we have helped 86 cats find homes, and part of every purchase goes to their vet care.</p>
+    <div class="row"><a class="btn" data-variant="accent" href="#m-signup">Join our community</a></div>
+  </div>
+</section>
+
+<section class="block block-sec" id="video">
+  <div class="wrap">
+    <div id="menuVideo"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <strong class="footer-brand">🐾 Whisker Haven Cafe</strong>
+        <p class="footer-tagline">A cat cafe in Davao City. Open daily, 10am to 9pm.</p>
+      </div>
+      <div>
+        <strong>Explore</strong>
+        <a href="#products">Products & Services</a>
+        <a href="#menu">Food & drink menu</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About Us</a>
+        <a href="#m-contact">Contact</a>
+      </div>
+      <div>
+        <strong>Account</strong>
+        <a href="#m-login">Log in</a>
+        <a href="#m-signup">Sign up</a>
+      </div>
+      <div>
+        <strong>Legal</strong>
+        <a href="#m-terms">Terms & conditions</a>
+        <a href="#m-privacy">Privacy</a>
+      </div>
+    </div>
+    <small>© 2026 Whisker Haven Cafe. All rights reserved. <a class="back-to-top" href="#home">Back to top</a></small>
+  </div>
+</footer>
+
+<div class="overlay" id="m-signin" role="dialog" aria-modal="true" aria-labelledby="t-signin">
+  <a class="backdrop" href="#close" aria-label="Close dialog"></a>
+  <div class="modal">
+    <h3 id="t-signin">Log in</h3>
+    <label>Email<input type="email" value=""></label>
+    <label>Password<input type="password" value=""></label>
+    <div class="actions">
+      <a class="btn" data-variant="ghost" href="#close">Cancel</a>
+      <a class="btn" data-variant="primary" href="#close">Log in</a>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="m-signup" role="dialog" aria-modal="true" aria-labelledby="t-signup">
+  <a class="backdrop" href="#close" aria-label="Close dialog"></a>
+  <div class="modal">
+    <h3 id="t-signup">Create your account</h3>
+    <label>Full name<input type="text" value=""></label>
+    <label>Email<input type="email" value=""></label>
+    <label>Password<input type="password" value=""></label>
+    <div class="actions">
+      <a class="btn" data-variant="ghost" href="#close">Cancel</a>
+      <a class="btn" data-variant="primary" href="#close">Sign up</a>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="m-book" role="dialog" aria-modal="true" aria-labelledby="t-book">
+  <a class="backdrop" href="#close" aria-label="Close dialog"></a>
+  <div class="modal">
+    <h3 id="t-book">Book a cuddle session</h3>
+    <label>Your name<input type="text" value=""></label>
+    <label>Date<input type="date" value=""></label>
+    <label>Pass<select><option>Drop-in (1 hour)</option><option>Day pass</option></select></label>
+    <label>Guests<input type="number" value="2"></label>
+    <div class="actions">
+      <a class="btn" data-variant="ghost" href="#close">Cancel</a>
+      <a class="btn" data-variant="primary" href="#close">Confirm booking</a>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="m-profile" role="dialog" aria-modal="true" aria-labelledby="t-profile">
+  <a class="backdrop" href="#close" aria-label="Close dialog"></a>
+  <div class="modal">
+    <h3 id="t-profile">Edit profile</h3>
+    <label>Name<input type="text" value="Mika Santos"></label>
+    <label>Email<input type="email" value="mika@example.com"></label>
+    <label>City<input type="text" value="Davao City"></label>
+    <div class="actions">
+      <a class="btn" data-variant="ghost" href="#close">Cancel</a>
+      <a class="btn" data-variant="primary" href="#close">Save changes</a>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="m-password" role="dialog" aria-modal="true" aria-labelledby="t-password">
+  <a class="backdrop" href="#close" aria-label="Close dialog"></a>
+  <div class="modal">
+    <h3 id="t-password">Change password</h3>
+    <label>Current password<input type="password" value=""></label>
+    <label>New password<input type="password" value=""></label>
+    <div class="actions">
+      <a class="btn" data-variant="ghost" href="#close">Cancel</a>
+      <a class="btn" data-variant="primary" href="#close">Update password</a>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="m-notifs" role="dialog" aria-modal="true" aria-labelledby="t-notifs">
+  <a class="backdrop" href="#close" aria-label="Close dialog"></a>
+  <div class="modal">
+    <h3 id="t-notifs">Notifications</h3>
+    <div class="switch">
+      <span>New booking alerts</span>
+      <input type="checkbox" checked class="switch-input" aria-label="New booking alerts">
+    </div>
+    <div class="switch">
+      <span>Adoption inquiries</span>
+      <input type="checkbox" checked class="switch-input" aria-label="Adoption inquiries">
+    </div>
+    <div class="switch">
+      <span>Low supply reminders</span>
+      <input type="checkbox" checked class="switch-input" aria-label="Low supply reminders">
+    </div>
+    <div class="actions">
+      <a class="btn" data-variant="ghost" href="#close">Cancel</a>
+      <a class="btn" data-variant="primary" href="#close">Save changes</a>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="m-terms" role="dialog" aria-modal="true" aria-labelledby="t-terms">
+  <a class="backdrop" href="#close" aria-label="Close dialog"></a>
+  <div class="modal">
+    <h3 id="t-terms">Terms & conditions</h3>
+    <p>Please wash your hands before entering the lounge, handle cats gently and never wake a sleeping cat. Photos are welcome without flash.</p>
+    <p>Bookings can be changed up to 2 hours before your slot. Adoption requests are reviewed by our rescue partner and are not guaranteed.</p>
+    <div class="actions">
+      <a class="btn" data-variant="ghost" href="#close">Cancel</a>
+      <a class="btn" data-variant="primary" href="#close">I agree</a>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="m-privacy" role="dialog" aria-modal="true" aria-labelledby="t-privacy">
+  <a class="backdrop" href="#close" aria-label="Close dialog"></a>
+  <div class="modal">
+    <h3 id="t-privacy">Privacy</h3>
+    <p>We only collect the details needed to run your booking or account. We never sell your data.</p>
+    <div class="actions">
+      <a class="btn" data-variant="ghost" href="#close">Cancel</a>
+      <a class="btn" data-variant="primary" href="#close">Got it</a>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="m-contact" role="dialog" aria-modal="true" aria-labelledby="t-contact">
+  <a class="backdrop" href="#close" aria-label="Close dialog"></a>
+  <div class="modal ct-modal">
+    <h3 id="t-contact">Contact us</h3>
+    <!-- EDIT ME: replace the address, phone, email and social links with your real details. -->
+    <div class="ct-row">
+      <span class="ct-ic" aria-hidden="true">📍</span>
+      <div>
+        <h4>Visit us</h4>
+        <p>Your street address, Davao City, Philippines<br><a class="ct-link" href="https://www.google.com/maps/search/?api=1&query=Whisker+Haven+Cafe+Davao+City" target="_blank" rel="noopener">Get directions</a></p>
+      </div>
+    </div>
+    <div class="ct-row">
+      <span class="ct-ic" aria-hidden="true">📞</span>
+      <div>
+        <h4>Call or text</h4>
+        <p><a class="ct-link" href="tel:+639000000000">+63 900 000 0000</a></p>
+      </div>
+    </div>
+    <div class="ct-row">
+      <span class="ct-ic" aria-hidden="true">✉️</span>
+      <div>
+        <h4>Email</h4>
+        <p><a class="ct-link" href="mailto:hello@whiskerhaven.example">hello@whiskerhaven.example</a></p>
+      </div>
+    </div>
+    <div class="ct-row">
+      <span class="ct-ic" aria-hidden="true">🕙</span>
+      <div>
+        <h4>Opening hours</h4>
+        <p>Daily, 10am to 9pm</p>
+      </div>
+    </div>
+    <div class="ct-row">
+      <span class="ct-ic" aria-hidden="true">🐾</span>
+      <div>
+        <h4>Follow us</h4>
+        <p><a class="ct-link" href="#" target="_blank" rel="noopener">Facebook</a> · <a class="ct-link" href="#" target="_blank" rel="noopener">Instagram</a></p>
+      </div>
+    </div>
+
+    <form id="contactForm">
+      <h3 class="ct-sub">Send us a message</h3>
+      <label>Your name<input type="text" id="contactName" required autocomplete="name"></label>
+      <label>Your email<input type="email" id="contactEmail" required autocomplete="email"></label>
+      <label>Message<textarea id="contactMessage" rows="4" required></textarea></label>
+      <p class="ct-note" id="contactNote" aria-live="polite"></p>
+      <div class="actions">
+        <a class="btn" data-variant="ghost" href="#close">Close</a>
+        <button class="btn" data-variant="primary" type="submit">Send message</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="overlay" id="m-rules" role="dialog" aria-modal="true" aria-labelledby="t-rules">
+  <a class="backdrop" href="#close" aria-label="Close dialog"></a>
+  <div class="modal">
+    <h3 id="t-rules">Lounge rules</h3>
+    <p>Wash your hands before you enter. Be gentle with the cats and never wake a sleeping one. No flash photos, and please keep food and drinks on the tables.</p>
+    <div class="actions">
+      <a class="btn" data-variant="ghost" href="#close">Cancel</a>
+      <a class="btn" data-variant="primary" href="#close">Got it</a>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="m-adopt" role="dialog" aria-modal="true" aria-labelledby="t-adopt">
+  <a class="backdrop" href="#close" aria-label="Close dialog"></a>
+  <div class="modal">
+    <h3 id="t-adopt">Adoption info</h3>
+    <p>Adoption forms open Monday to Saturday. Meet the cats in the lounge, then our rescue partner reviews your request.</p>
+    <div class="actions">
+      <a class="btn" data-variant="ghost" href="#close">Cancel</a>
+      <a class="btn" data-variant="primary" href="#close">Got it</a>
+    </div>
+  </div>
+</div>
+
+
+<div class="shop-modal-backdrop" id="orderModal" hidden>
+  <section class="shop-modal" role="dialog" aria-modal="true" aria-labelledby="orderHeading">
+    <button class="shop-modal-close" type="button" data-close-order aria-label="Close">×</button>
+    <h2 id="orderHeading">Your order</h2>
+    <img id="orderImage" class="order-preview-image" src="" alt="">
+    <h3 id="orderName"></h3>
+    <p class="order-unit-price">Price: <strong id="orderPrice"></strong></p>
+    <label class="quantity-label" for="orderQuantity">Quantity</label>
+    <input id="orderQuantity" type="number" min="1" value="1">
+    <div class="order-total-row"><span>Total</span><strong id="orderTotal">₱0</strong></div>
+    <div class="shop-modal-actions">
+      <button class="shop-secondary-btn" type="button" data-close-order>Cancel</button>
+      <button class="shop-primary-btn" type="button" id="continuePayment">Continue to payment</button>
+    </div>
+  </section>
+</div>
+
+<div class="shop-modal-backdrop" id="paymentModal" hidden>
+  <section class="shop-modal" role="dialog" aria-modal="true" aria-labelledby="paymentHeading">
+    <button class="shop-modal-close" type="button" data-close-order aria-label="Close">×</button>
+    <h2 id="paymentHeading">Choose payment method</h2>
+    <p class="payment-intro">Select how you want to pay.</p>
+    <form id="paymentForm">
+      <div class="payment-options">
+        <label class="payment-option">
+          <input type="radio" name="paymentMethod" value="GCash" required>
+              <img src="gcash.png" alt="GCash Logo">
+          <span><strong>GCash</strong><small>Pay using your GCash account</small></span>
+        </label>
+        <label class="payment-option">
+          <input type="radio" name="paymentMethod" value="Maya">
+         <img src="maya.png" alt="Maya Logo">
+          <span><strong>Maya</strong><small>Pay using your Maya account</small></span>
+        </label>
+        <label class="payment-option">
+          <input type="radio" name="paymentMethod" value="Cash">
+          <span class="payment-icon cash-icon">₱</span>
+          <span><strong>Cash at the counter</strong><small>Pay when you collect your order</small></span>
+        </label>
+      </div>
+      <div class="order-total-row payment-total-row"><span>Amount to pay</span><strong id="paymentTotal">₱0</strong></div>
+      <p id="paymentStatus" class="payment-status" aria-live="polite"></p>
+      <div class="shop-modal-actions">
+        <button class="shop-secondary-btn" type="button" id="backToOrder">Back</button>
+        <button class="shop-primary-btn" type="submit" id="finishOrder">Place order</button>
+      </div>
+    </form>
+  </section>
+</div>
+
+<div class="auth-overlay" id="loginModal">
+  <div class="auth-box">
+    <button class="auth-close" onclick="closeAuth()">×</button>
+    <h2>Welcome Back!</h2>
+    <p>Log in to your Whisker Haven account.</p>
+
+    <form id="loginForm">
+      <label>Email Address</label>
+      <input type="email" id="loginEmail" placeholder="Enter your email" required>
+
+      <label>Password</label>
+      <div class="password-field">
+        <input type="password" id="loginPassword" placeholder="Enter your password" required>
+        <button type="button" onclick="togglePassword('loginPassword')">Show</button>
+      </div>
+
+      <p id="loginMessage"></p>
+      <button type="submit" class="auth-submit">Log In</button>
+    </form>
+
+    <p>Don't have an account?
+      <a href="#" onclick="showSignup(event)">Sign Up</a>
+    </p>
+  </div>
+</div>
+
+<div class="auth-overlay" id="signupModal">
+  <div class="auth-box">
+    <button class="auth-close" onclick="closeAuth()">×</button>
+    <h2>Create Account</h2>
+    <p>Join the Whisker Haven family!</p>
+
+    <form id="signupForm">
+      <label>Full Name</label>
+      <input type="text" id="signupName" placeholder="Enter your name" required>
+
+      <label>Email Address</label>
+      <input type="email" id="signupEmail" placeholder="Enter your email" required>
+
+      <label>Password</label>
+      <div class="password-field">
+        <input type="password" id="signupPassword" placeholder="Create a password" minlength="6" required>
+        <button type="button" onclick="togglePassword('signupPassword')">Show</button>
+      </div>
+
+      <p id="signupMessage"></p>
+      <button type="submit" class="auth-submit">Create Account</button>
+    </form>
+
+    <p>Already have an account?
+      <a href="#" onclick="showLogin(event)">Log In</a>
+    </p>
+  </div>
+</div>
+
+<div id="userWelcome" class="user-welcome" hidden>
+  <span id="welcomeName"></span>
+  <button type="button" onclick="logoutUser()">Log Out</button>
+</div>
+
+</body>
+</html>
